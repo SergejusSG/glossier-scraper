@@ -1,0 +1,21 @@
+Tools used:
+- Python
+- Playwright
+- Pandas
+
+Approach:
+- Initially attempted to scrape individual product pages
+- Encountered Cloudflare protection (CAPTCHA)
+- Adjusted approach to scrape data from collection page
+
+Assumptions:
+- product_id extracted from URL
+- price taken from product card
+
+Trade-offs:
+- Did not scrape full product descriptions due to anti-bot protection
+- Focused on reliable extraction from listing page
+
+AI usage:
+- Used AI for syntax errors and debugging
+- Fixing Cloudflare
